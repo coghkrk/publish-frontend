@@ -18,16 +18,14 @@
 * PC 웹 호환성 :
 * Mobile 웹 호환성 :
 * 해상도
-    * Mobile : 360px - 767px
-    * Tablet : 768px - 1023px
-    * Desktop : 1024px - 1920px (소형 : 1069px)
-<!-- * 에디터 : Webstorm  
-    * [codespace 세팅]
-    * preferences > Editor > Code style
-    * HTML > Tabs and Indents > Tab Size
-        * Tab Size : 2
-        * Indent : 2
-        * Continuation Indent : 4 -->
+    * $breakpoint-mobile-xs: 320px;
+    * $breakpoint-mobile-s: 500px;
+    * $breakpoint-mobile: 768px;
+    * $breakpoint-tablet-s: 960px;
+    * $breakpoint-tablet: 1240px;
+* html,scss,css tab size 
+    * Indent : 4 (space)
+    * Tab size : 4
   &nbsp;
   &nbsp;  
   &nbsp;  
@@ -260,7 +258,7 @@
   | 보이기 | .show | display 의 상태, 이중 클래스로 사용 |  |
   | 숨기기 | .hide | display 의 상태, 이중 클래스로 사용 |  |
   | 활성화 | .active / -active / .on | css 활성화 |  |
-  | 아이콘 | -icon |  | .notice-icon |
+  | 아이콘 | .icon- |  | .icon-notice |
   | 체크박스 | .check- |  |  |
   | 셀렉트박스 | .select- |  |  |
   | 라디오 | .radio- |  |  | 
@@ -331,7 +329,7 @@
 | - | 4 레벨 | h4 |  |  
 | - | 5 레벨 | h5 |  |
 | - | 6 레벨 | h6 |  |
-| 컨텐츠<br/>(inline Type) | 링크 | a | href="javascript:void(0)"을 적용한다. (임시 값) |
+| 컨텐츠<br/>(inline Type) | 링크 | a | |
 | - | 버튼 | button |  |
 | - | 중요한 제목 | strong |  |
 | - | 의미 있는 강조 | em |  |
@@ -552,7 +550,7 @@
     
             | 순서 | 속성 | 속성 값 |   
             | ------ | ------ | ------ | 
-            | 1 | display | none , block , inline , inline-block |
+            | 1 | display | grid, flex, none , block , inline , inline-block |
             | 2 | visibility | visible , hidden , scroll , auto |
             | 3 | width | auto , length(px,rem) , % | 
             | - | min-width | - | 
@@ -666,27 +664,11 @@
            ```
            &nbsp;  
            &nbsp;
-   * #### 미디어 타입
-       * 미디어 타입은 (responsive.css)에 작성한다.
-       * 미디어 타입 참고 
-           * ( https://developer.mozilla.org/ko/docs/Web/Guide/CSS/Media_queries ){:target="_blank"}
-           * [미디어쿼리 초보자 안내서](https://developer.mozilla.org/ko/docs/Learn/CSS/CSS_layout/%EB%AF%B8%EB%94%94%EC%96%B4_%EC%BF%BC%EB%A6%AC_%EC%B4%88%EB%B3%B4%EC%9E%90_%EC%95%88%EB%82%B4%EC%84%9C) {:target="_blank"}   
-             &nbsp;
-             
-       ```css
-       /* responsive.css */
-       @media all and (max-width: 1024px) {
-          /* css here */
-       }
-       @media all and (max-width: 768px) {
-          /* css here */
-       }
-       @media all and (max-width: 360px) {
-          /* css here */
-       }
-       ```
+   <!-- * #### 미디어 타입
+       * 미디어 타입은에 작성한다.
+       
        &nbsp;  
-       &nbsp; 
+       &nbsp;  -->
    * #### 주석
        * 주석 기호와 주석 내용 사이에는 반드시 공백 한 칸이 있어야 한다.
        * css 주석 처리는 시작 주석을 작성하며 종료 주석은 작성하지 않는다.
